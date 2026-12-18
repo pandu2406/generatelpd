@@ -1,0 +1,634 @@
+{
+    "kecamatan": [
+        "Mersam",
+        "Maro Sebo Ulu",
+        "Batin Xxiv",
+        "Muara Tembesi",
+        "Muara Bulian",
+        "Bajubang",
+        "Maro Sebo Ilir",
+        "Pemayung"
+    ],
+    "keldes": [
+        {
+            "kode": "010009",
+            "desa": "Sengkati Kecil",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010010",
+            "desa": "Mersam",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010011",
+            "desa": "Benteng Rendah",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010012",
+            "desa": "Kembang Paseban",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010013",
+            "desa": "Kembang Tanjung",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010014",
+            "desa": "Pematang Gadung",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010015",
+            "desa": "Teluk Melintang",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010016",
+            "desa": "Sengkati Gedang",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010017",
+            "desa": "Sengkati Baru",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010018",
+            "desa": "Sungai Puar",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010025",
+            "desa": "Rantau Gedang",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010026",
+            "desa": "Tapah Sari",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010027",
+            "desa": "Bukit Harapan",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010028",
+            "desa": "Bukit Kemuning",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010029",
+            "desa": "Belanti Jaya",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010030",
+            "desa": "Simpang Rantau Gedang",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010031",
+            "desa": "Sengkati Mudo",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "010032",
+            "desa": "Tanjung Putra",
+            "kecamatan": "Mersam"
+        },
+        {
+            "kode": "011001",
+            "desa": "Batu Sawar",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011002",
+            "desa": "Peninjauan",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011003",
+            "desa": "Teluk Leban",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011004",
+            "desa": "Kampung Baru",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011005",
+            "desa": "Padang Kelapo",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011006",
+            "desa": "Sungai Lingkar",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011007",
+            "desa": "Sungai Ruan Ilir",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011008",
+            "desa": "Sungai Ruan Ulu",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011009",
+            "desa": "Olak Kemang",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011010",
+            "desa": "Tebing Tinggi",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011011",
+            "desa": "Rengas Ix",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011012",
+            "desa": "Kembang Seri",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011013",
+            "desa": "Buluh Kasab",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011014",
+            "desa": "Simpang Sungai Rengas",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011015",
+            "desa": "Rawa Mekar",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011016",
+            "desa": "Mekar Sari",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "011017",
+            "desa": "Kembang Seri Baru",
+            "kecamatan": "Maro Sebo Ulu"
+        },
+        {
+            "kode": "020001",
+            "desa": "Jelutih",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020002",
+            "desa": "Olak Besar",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020003",
+            "desa": "Durian Luncuk",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020004",
+            "desa": "Aur Gading",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020005",
+            "desa": "Hajran",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020006",
+            "desa": "Paku Aji",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020007",
+            "desa": "Muara Jangga",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020008",
+            "desa": "Mata Gual",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020009",
+            "desa": "Koto Boyo",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020010",
+            "desa": "Karmeo",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020011",
+            "desa": "Simpang Karmeo",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020012",
+            "desa": "Jangga",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020013",
+            "desa": "Terentang Baru",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020014",
+            "desa": "Jangga Baru",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020015",
+            "desa": "Bulian Baru",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020016",
+            "desa": "Simpang Jelutih",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "020017",
+            "desa": "Simpang Aur Gading",
+            "kecamatan": "Batin Xxiv"
+        },
+        {
+            "kode": "030001",
+            "desa": "Jebak",
+            "kecamatan": "Muara Tembesi"
+        },
+        {
+            "kode": "030002",
+            "desa": "Ampelu",
+            "kecamatan": "Muara Tembesi"
+        },
+        {
+            "kode": "030003",
+            "desa": "Tanjung Marwo",
+            "kecamatan": "Muara Tembesi"
+        },
+        {
+            "kode": "030004",
+            "desa": "Kampung Baru",
+            "kecamatan": "Muara Tembesi"
+        },
+        {
+            "kode": "030005",
+            "desa": "Sukaramai",
+            "kecamatan": "Muara Tembesi"
+        },
+        {
+            "kode": "030006",
+            "desa": "Pasar Muara Tembesi",
+            "kecamatan": "Muara Tembesi"
+        },
+        {
+            "kode": "030007",
+            "desa": "Rambutan Masam",
+            "kecamatan": "Muara Tembesi"
+        },
+        {
+            "kode": "030008",
+            "desa": "Pulau",
+            "kecamatan": "Muara Tembesi"
+        },
+        {
+            "kode": "030009",
+            "desa": "Sungai Pulai",
+            "kecamatan": "Muara Tembesi"
+        },
+        {
+            "kode": "030010",
+            "desa": "Rantau Kapas Mudo",
+            "kecamatan": "Muara Tembesi"
+        },
+        {
+            "kode": "030011",
+            "desa": "Rantau Kapas Tuo",
+            "kecamatan": "Muara Tembesi"
+        },
+        {
+            "kode": "030012",
+            "desa": "Ampelu Mudo",
+            "kecamatan": "Muara Tembesi"
+        },
+        {
+            "kode": "030013",
+            "desa": "Pelayangan",
+            "kecamatan": "Muara Tembesi"
+        },
+        {
+            "kode": "030014",
+            "desa": "Pematang Lima Suku",
+            "kecamatan": "Muara Tembesi"
+        },
+        {
+            "kode": "040007",
+            "desa": "Singkawang",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040008",
+            "desa": "Kilangan",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040012",
+            "desa": "Rantau Puri",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040013",
+            "desa": "Sungai Buluh",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040014",
+            "desa": "Muara Bulian",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040015",
+            "desa": "Sridadi",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040016",
+            "desa": "Tenam",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040017",
+            "desa": "Simpang Terusan",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040018",
+            "desa": "Pasar Terusan",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040020",
+            "desa": "Napal Sisik",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040021",
+            "desa": "Malapari",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040023",
+            "desa": "Olak",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040024",
+            "desa": "Teratai",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040025",
+            "desa": "Bajubang Laut",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040026",
+            "desa": "Sungai Baung",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040027",
+            "desa": "Aro",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040028",
+            "desa": "Muara Singoan",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040033",
+            "desa": "Rengas Condong",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040034",
+            "desa": "Pasar Baru",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040035",
+            "desa": "Rambahan",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "040036",
+            "desa": "Pelayangan",
+            "kecamatan": "Muara Bulian"
+        },
+        {
+            "kode": "041001",
+            "desa": "Sungkai",
+            "kecamatan": "Bajubang"
+        },
+        {
+            "kode": "041002",
+            "desa": "Bungku",
+            "kecamatan": "Bajubang"
+        },
+        {
+            "kode": "041003",
+            "desa": "Mekar Jaya",
+            "kecamatan": "Bajubang"
+        },
+        {
+            "kode": "041004",
+            "desa": "Pompa Air",
+            "kecamatan": "Bajubang"
+        },
+        {
+            "kode": "041005",
+            "desa": "Ladang Peris",
+            "kecamatan": "Bajubang"
+        },
+        {
+            "kode": "041006",
+            "desa": "Penerokan",
+            "kecamatan": "Bajubang"
+        },
+        {
+            "kode": "041007",
+            "desa": "Bajubang",
+            "kecamatan": "Bajubang"
+        },
+        {
+            "kode": "041008",
+            "desa": "Batin",
+            "kecamatan": "Bajubang"
+        },
+        {
+            "kode": "041009",
+            "desa": "Petajen",
+            "kecamatan": "Bajubang"
+        },
+        {
+            "kode": "041010",
+            "desa": "Mekar Sari Nes",
+            "kecamatan": "Bajubang"
+        },
+        {
+            "kode": "042001",
+            "desa": "Terusan",
+            "kecamatan": "Maro Sebo Ilir"
+        },
+        {
+            "kode": "042002",
+            "desa": "Danau Embat",
+            "kecamatan": "Maro Sebo Ilir"
+        },
+        {
+            "kode": "042003",
+            "desa": "Bulian Jaya",
+            "kecamatan": "Maro Sebo Ilir"
+        },
+        {
+            "kode": "042004",
+            "desa": "Tidar Kuranji",
+            "kecamatan": "Maro Sebo Ilir"
+        },
+        {
+            "kode": "042005",
+            "desa": "Kehidupan Baru",
+            "kecamatan": "Maro Sebo Ilir"
+        },
+        {
+            "kode": "042006",
+            "desa": "Karya Mukti",
+            "kecamatan": "Maro Sebo Ilir"
+        },
+        {
+            "kode": "042007",
+            "desa": "Bukit Sari",
+            "kecamatan": "Maro Sebo Ilir"
+        },
+        {
+            "kode": "042008",
+            "desa": "Terusan",
+            "kecamatan": "Maro Sebo Ilir"
+        },
+        {
+            "kode": "050003",
+            "desa": "Tebing Tinggi",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050004",
+            "desa": "Simpang Kubu Kandang",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050005",
+            "desa": "Kubu Kandang",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050006",
+            "desa": "Kuap",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050007",
+            "desa": "Senaning",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050008",
+            "desa": "Jembatan Mas",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050009",
+            "desa": "Awin",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050010",
+            "desa": "Serasah",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050011",
+            "desa": "Pulau Betung",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050012",
+            "desa": "Ture",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050013",
+            "desa": "Lubuk Ruso",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050014",
+            "desa": "Olak Rambahan",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050015",
+            "desa": "Lopak Aur",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050016",
+            "desa": "Selat",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050017",
+            "desa": "Teluk",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050018",
+            "desa": "Pulau Raman",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050019",
+            "desa": "Kaos",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050020",
+            "desa": "Teluk Ketapang",
+            "kecamatan": "Pemayung"
+        },
+        {
+            "kode": "050021",
+            "desa": "Kampung Pulau",
+            "kecamatan": "Pemayung"
+        }
+    ]
+}

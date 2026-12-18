@@ -1,0 +1,74 @@
+# Stage 1: Build Rust CLI (lpd-engine)
+FROM rust:1.85-slim-bookworm AS rust-builder
+WORKDIR /build
+COPY rust-engine/Cargo.toml rust-engine/Cargo.lock* ./
+COPY rust-engine/src ./src
+RUN cargo build --release
+
+# Stage 2: Install Composer PHP dependencies (production)
+FROM composer:2 AS composer-builder
+WORKDIR /app
+COPY web/composer.json web/composer.lock ./
+RUN composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader --no-scripts
+
+# Stage 3: Final PHP + Apache + Python + Tesseract + Rust runtime
+FROM php:8.3-apache-bookworm
+
+COPY --from=mlocati/php-extension-installer:2 /usr/bin/install-php-extensions /usr/local/bin/
+RUN install-php-extensions pdo_pgsql pgsql pdo_sqlite zip gd exif bcmath intl opcache
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        tesseract-ocr \
+        tesseract-ocr-ind \
+        tesseract-ocr-eng \
+        python3 \
+        python3-venv \
+        ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY web/scripts/requirements.txt /tmp/requirements.txt
+RUN python3 -m venv /opt/venv \
+    && /opt/venv/bin/pip install --no-cache-dir --upgrade pip \
+    && /opt/venv/bin/pip install --no-cache-dir -r /tmp/requirements.txt \
+    && rm -f /tmp/requirements.txt
+
+COPY --from=rust-builder /build/target/release/lpd-engine /usr/local/bin/lpd-engine
+RUN chmod +x /usr/local/bin/lpd-engine
+
+RUN a2enmod rewrite headers
+COPY docker/apache-vhost.conf /etc/apache2/sites-available/000-default.conf
+COPY docker/php.ini /usr/local/etc/php/conf.d/99-lpd.ini
+
+WORKDIR /var/www/html/web
+COPY web/ /var/www/html/web/
+COPY --from=composer-builder /app/vendor /var/www/html/web/vendor
+
+RUN mkdir -p \
+        storage/framework/views \
+        storage/framework/cache/data \
+        storage/framework/sessions \
+        storage/logs \
+        storage/app/private/alokasi \
+        storage/app/private/generated \
+        storage/app/private/previews \
+        storage/app/private/surat_tugas \
+        storage/app/private/tmp \
+        storage/app/public/uploads/geotag \
+        storage/app/public/uploads/visum \
+        bootstrap/cache \
+    && chown -R www-data:www-data storage bootstrap/cache \
+    && chmod -R 775 storage bootstrap/cache \
+    && php artisan package:discover --ansi \
+    && (php artisan storage:link || true)
+
+COPY docker/entrypoint.sh /usr/local/bin/entrypoint.sh
+RUN sed -i 's/\r$//' /usr/local/bin/entrypoint.sh \
+    && chmod +x /usr/local/bin/entrypoint.sh
+
+ENV LPD_RUST_BIN=/usr/local/bin/lpd-engine \
+    LPD_TESSERACT_BIN=/usr/bin/tesseract \
+    LPD_PYTHON_BIN=/opt/venv/bin/python \
+    PORT=80
+
+EXPOSE 80
+ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]

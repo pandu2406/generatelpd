@@ -1,0 +1,9 @@
+pdfplumber
+pymupdf
+openpyxl
+python-docx
+pytesseract
+Pillow
+requests
+beautifulsoup4
+paramiko
