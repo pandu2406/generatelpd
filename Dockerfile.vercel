@@ -1,5 +1,5 @@
 # Stage 1: Build Rust CLI (lpd-engine)
-FROM rust:1.85-slim-bookworm AS rust-builder
+FROM rust:slim-bookworm AS rust-builder
 WORKDIR /build
 COPY rust-engine/Cargo.toml rust-engine/Cargo.lock* ./
 COPY rust-engine/src ./src
